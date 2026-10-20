@@ -23,6 +23,17 @@ const projects = [
   },
   {
     number: "03",
+    title: "AirShare",
+    category: "Wireless File Transfer Platform",
+    description:
+      "A private wireless file-transfer application designed to move files between Android and Windows without USB cables or cloud file storage. Includes device pairing, transfer progress, and a desktop dashboard for managing connected devices.",
+    technologies: ["React", "TypeScript", "Node.js", "Express", "Vite", "REST API"],
+    live: "",
+    github: "https://github.com/molliakhil07/Airshare",
+    label: "CROSS-PLATFORM",
+  },
+  {
+    number: "04",
     title: "ScanKart",
     category: "Mobile Application",
     description:
