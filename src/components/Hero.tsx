@@ -14,7 +14,7 @@ function Hero() {
           <div className="hero-buttons">
             <a href="#projects" className="button button-primary">Explore my work <span aria-hidden="true">↗</span></a>
             <a href="#contact" className="button button-secondary">Get in touch</a>
-            <a href="/resume/Molli-Akhil-Kumar-Resume.pdf" download className="button button-quiet">Resume <span aria-hidden="true">↓</span></a>
+            <a href="/resume/MAK_Resume_2026.pdf" download className="button button-quiet">Resume <span aria-hidden="true">↓</span></a>
           </div>
           <span className="hero-card-index">PORTFOLIO / 2026</span>
         </div>
