@@ -1,7 +1,7 @@
 function Contact() {
   return (
     <section id="contact" className="section"><div className="section-container">
-      <div className="section-heading"><div><span className="section-index">05 / SAY HELLO</span><h2>Contact</h2></div><p className="section-aside">Good things start with a conversation.</p></div>
+      <div className="section-heading"><div><span className="section-index">06 / SAY HELLO</span><h2>Contact</h2></div><p className="section-aside">Good things start with a conversation.</p></div>
       <div className="contact-grid">
         <article className="surface-card contact-intro-card"><span className="card-kicker">HAVE A PROJECT IN MIND?</span><h3>Let's build<br /><span>something together.</span></h3><p>I'm always interested in learning, building new projects and connecting with people who are passionate about technology.</p><a className="button button-primary" href="mailto:molliakhil07@gmail.com">Send me an email <span aria-hidden="true">↗</span></a><span className="contact-decoration" aria-hidden="true">✳</span></article>
         <div className="contact-link-grid">

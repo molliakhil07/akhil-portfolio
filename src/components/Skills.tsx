@@ -8,7 +8,7 @@ const skillGroups = [
 function Skills() {
   return (
     <section id="skills" className="section"><div className="section-container">
-      <div className="section-heading"><div><span className="section-index">02 / TOOLKIT</span><h2>Skills &amp; tools</h2></div><p className="section-aside">Technologies explored through coursework and hands-on projects.</p></div>
+      <div className="section-heading"><div><span className="section-index">03 / TOOLKIT</span><h2>Skills &amp; tools</h2></div><p className="section-aside">Technologies explored through coursework and hands-on projects.</p></div>
       <div className="skills-grid">
         {skillGroups.map((group) => <article className="surface-card skill-group-card" key={group.number}>
           <div className="skill-card-heading"><span className="card-kicker">{group.number} / CATEGORY</span><span className="skill-card-mark" aria-hidden="true">↗</span></div>

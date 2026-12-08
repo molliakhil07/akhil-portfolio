@@ -1,14 +1,14 @@
 const projects = [
   {
     number: "01",
-    title: "Chatter Box",
-    category: "Personal Messaging Application",
+    title: "AirShare",
+    category: "Wireless File Transfer Platform",
     description:
-      "A full-stack personal messaging application built with real-time communication. Includes user authentication, email verification, password reset, messaging, reply interactions, and message management.",
-    technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Socket.IO"],
-    live: "https://molli-portfolio.vercel.app/",
-    github: "https://github.com/molliakhil07/chatter-box",
-    label: "FULL-STACK",
+      "A private wireless file-transfer application designed to move files between Android and Windows without USB cables or cloud file storage. Includes device pairing, transfer progress, and a desktop dashboard for managing connected devices.",
+    technologies: ["React", "TypeScript", "Node.js", "Express", "Vite", "REST API"],
+    live: "",
+    github: "https://github.com/molliakhil07/Airshare",
+    label: "CROSS-PLATFORM",
   },
   {
     number: "02",
@@ -23,14 +23,14 @@ const projects = [
   },
   {
     number: "03",
-    title: "AirShare",
-    category: "Wireless File Transfer Platform",
+    title: "Chatter Box",
+    category: "Personal Messaging Application",
     description:
-      "A private wireless file-transfer application designed to move files between Android and Windows without USB cables or cloud file storage. Includes device pairing, transfer progress, and a desktop dashboard for managing connected devices.",
-    technologies: ["React", "TypeScript", "Node.js", "Express", "Vite", "REST API"],
-    live: "",
-    github: "https://github.com/molliakhil07/Airshare",
-    label: "CROSS-PLATFORM",
+      "A full-stack personal messaging application built with real-time communication. Includes user authentication, email verification, password reset, messaging, reply interactions, and message management.",
+    technologies: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Prisma", "Socket.IO"],
+    live: "https://molli-portfolio.vercel.app/",
+    github: "https://github.com/molliakhil07/chatter-box",
+    label: "FULL-STACK",
   },
   {
     number: "04",
@@ -51,7 +51,7 @@ function Projects() {
       <div className="section-container">
         <div className="section-heading">
           <div>
-            <span className="section-index">03 / SELECTED WORK</span>
+            <span className="section-index">04 / SELECTED WORK</span>
             <h2>Projects</h2>
           </div>
           <p className="section-aside">
